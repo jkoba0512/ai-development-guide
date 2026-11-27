@@ -1,0 +1,58 @@
+INHERIT: mkdocs.yml
+site_name: AI開発実践ガイド
+site_description: AIを使った開発の準備、仕様作成、実装、検証、安全な権限設定、引き継ぎ
+site_url: https://jkoba0512.github.io/ai-development-guide/ja/
+docs_dir: docs/ja
+site_dir: site/ja
+exclude_docs: ""
+theme:
+  language: ja
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+plugins:
+  - search:
+      lang:
+        - ja
+        - en
+nav:
+  - はじめに: index.md
+  - 料金・無料枠・学割: plans.md
+  - ツール別セットアップ:
+      - Antigravity: tools/antigravity.md
+      - Grok Build: tools/grok-build.md
+      - GitHub Copilot: tools/copilot.md
+      - Codex: tools/codex.md
+      - Claude Code: tools/claude-code.md
+  - 共通セットアップ: setup.md
+  - Pythonとuv: python-uv.md
+  - 演習プロジェクト: practice.md
+  - 開発の進め方:
+      - 仕様を書く: workflow/specification.md
+      - 実装と検証: workflow/implementation.md
+      - 安全な権限設定: workflow/permissions.md
+      - 環境間の引き継ぎ: workflow/handoff.md
+  - 発展:
+      - Obsidianで知識を整理する: obsidian.md
+  - テンプレート: templates.md
+  - トラブル対処: troubleshooting.md
+  - ローカル検証と公開: maintenance.md
+  - 公式情報と更新履歴: sources.md
+extra:
+  alternate:
+    - name: English
+      link: "../"
+      lang: en
+    - name: 日本語
+      link: ""
+      lang: ja

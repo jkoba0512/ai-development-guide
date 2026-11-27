@@ -21,7 +21,8 @@ jobs:
       - run: uv sync --locked
       - run: uv run --locked python scripts/check_docs.py
       - run: uv run --locked python -m unittest discover -s docs/assets/example -v
-      - run: uv run --locked mkdocs build --strict
+      - run: uv run --locked python scripts/build_docs.py
+      - run: uv run --locked python scripts/check_site.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

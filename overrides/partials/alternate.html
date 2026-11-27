@@ -1,0 +1,23 @@
+{# Preserve page paths without MkDocs normalizing away the sibling site's ../. #}
+{% set current_url = page.url if page else "" %}
+{% set root = "../" * (current_url.split("/") | length - 1) %}
+<div class="md-header__option">
+  <div class="md-select">
+    {% set icon = config.theme.icon.alternate or "material/translate" %}
+    <button class="md-header__button md-icon" aria-label="{{ lang.t('select.language') }}">
+      {% include ".icons/" ~ icon ~ ".svg" %}
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        {% for alt in config.extra.alternate %}
+          {% set destination = root ~ alt.link ~ current_url %}
+          <li class="md-select__item">
+            <a href="{{ destination or '.' }}" hreflang="{{ alt.lang }}" class="md-select__link"{% if alt.lang == config.theme.language %} aria-current="page"{% endif %}>
+              {{ alt.name }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>

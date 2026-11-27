@@ -1,0 +1,36 @@
+# 引き継ぎ
+
+更新日：[日付]
+
+## 目的と現状
+
+[何を作っているか、存在するコード、未完了の内容]
+要件と理由はSPEC.mdを参照。
+
+## 場所とコマンド
+
+- フォルダー：[秘密を含めない場所]
+- 起動：[コマンド]
+- テスト：[コマンド]
+- Gitブランチ／コミット：[Gitを使う場合のみ]
+
+## 次の作業
+
+[具体的な作業を一つと、期待する結果]
+
+## 未解決の疑問
+
+[疑問、または「なし」]
+
+## 移動先での確認
+
+[検証を再実行する。以前の結果は、保存を依頼・承認したものがある場合だけ参照する。]
+
+## 次の会話への指示
+
+共通の作業ルール、SPEC.md、この引き継ぎを読んでください。
+提供されたENVIRONMENT.mdと保存済みの結果も使ってください。
+ファイルを変更する前に要約してください。
+
+作業ルールの参照：
+[説明](https://jkoba0512.github.io/ai-development-guide/ja/templates/#tool-independent-working-rules)・[準備](https://jkoba0512.github.io/ai-development-guide/ja/setup/#prepare-your-records)・[テンプレート](https://jkoba0512.github.io/ai-development-guide/ja/assets/templates/WORKING_RULES.md.txt)

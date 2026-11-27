@@ -1,0 +1,8 @@
+# 決定事項はSPEC.mdへ移りました
+
+以前のリンク向けに残しているダウンロードです。
+この演習ではSPEC.mdの「決定事項と理由」に記録します。
+
+すでにこのファイルを使っていた場合は関連する内容をSPEC.mdへ移し、以後はそこで更新します。
+
+仕様テンプレート：https://jkoba0512.github.io/ai-development-guide/ja/assets/templates/SPEC.md.txt
